@@ -770,3 +770,103 @@ input:focus, select:focus, textarea:focus { border-color: var(--gold-600); box-s
   .brand-subtitle { display: none; }
   .language-select { max-width: 102px; font-size: 0.76rem; }
 }
+
+/* Refinamentos v0.5 */
+html { font-size: 13px; }
+:root { --container: 1040px; }
+.section { padding: 2.65rem 0; }
+.section.compact { padding: 2rem 0; }
+.hero { padding: 3.35rem 0 2.4rem; }
+.hero h1 { letter-spacing: -0.035em; }
+.hero .lead { max-width: 62ch; }
+.hero-tools-panel { padding: 1.05rem; border-radius: 26px; }
+.tools-panel-heading h2 { font-size: clamp(1.35rem, 1.8vw, 1.85rem); }
+.tools-panel-heading p { font-size: 0.9rem; }
+.hero-tool-item { padding: 0.68rem; border-radius: 19px; }
+.hero-tool-item img { width: 52px; height: 52px; }
+.summary-card, .card, .tool-card { border-radius: 18px; }
+.summary-card:hover, .summary-card:focus-visible, .tool-card:hover, .tool-card:focus-visible, .tool-index-card:hover, .tool-index-card:focus-visible { transform: translateY(-5px); }
+.tools-home-section::before {
+  content: "";
+  position: absolute;
+  inset: 1rem auto auto 8%;
+  width: 10rem;
+  height: 10rem;
+  border-radius: 999px;
+  background: radial-gradient(circle, rgba(234,217,173,0.13), transparent 68%);
+  animation: drift 10s ease-in-out infinite alternate-reverse;
+}
+.tool-index-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+.tool-index-card {
+  display: grid;
+  gap: 0.35rem;
+  justify-items: center;
+  text-align: center;
+  padding: 1rem;
+  border: 1px solid rgba(139,103,46,0.22);
+  border-radius: 22px;
+  background: rgba(255,250,241,0.72);
+  box-shadow: var(--shadow-soft);
+  text-decoration: none;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+}
+.tool-index-card img { height: 82px; width: 100%; object-fit: contain; }
+.tool-index-card span { color: var(--gold-700); text-transform: uppercase; letter-spacing: 0.12em; font-size: 0.68rem; font-weight: 900; }
+.tool-index-card strong { color: var(--green-900); font-family: var(--font-title); font-size: 1.15rem; }
+.tool-index-card:hover, .tool-index-card:focus-visible { border-color: rgba(184,138,58,0.52); box-shadow: var(--shadow); }
+.tool-detail-section { scroll-margin-top: 84px; }
+.tool-detail-card {
+  display: grid;
+  grid-template-columns: 0.72fr 1.28fr;
+  gap: 1.6rem;
+  align-items: center;
+  padding: 1.55rem;
+  border: 1px solid rgba(139,103,46,0.22);
+  border-radius: 28px;
+  background: rgba(255,250,241,0.76);
+  box-shadow: var(--shadow-soft);
+}
+.tool-detail-card.reverse { grid-template-columns: 1fr 0.72fr; }
+.tool-detail-card.reverse .tool-detail-logo { order: 2; }
+.tool-detail-logo {
+  display: grid;
+  place-items: center;
+  min-height: 230px;
+  border-radius: 24px;
+  background:
+    radial-gradient(circle at 50% 18%, rgba(216,189,123,0.23), transparent 12rem),
+    linear-gradient(180deg, rgba(255,250,241,0.9), rgba(248,241,228,0.62));
+  border: 1px solid rgba(139,103,46,0.18);
+}
+.tool-detail-logo img { max-height: 170px; width: 86%; object-fit: contain; }
+.tool-detail-copy .btn { margin-top: 1.1rem; }
+.resource-list { display: grid; gap: 1rem; }
+.resource-card {
+  display: grid;
+  grid-template-columns: 118px 1fr;
+  gap: 1.15rem;
+  align-items: center;
+  padding: 1.25rem;
+  border: 1px solid rgba(139,103,46,0.22);
+  border-radius: 24px;
+  background: rgba(255,250,241,0.84);
+  box-shadow: var(--shadow-soft);
+}
+.resource-card img { width: 104px; height: 104px; object-fit: contain; }
+.resource-card h3 { margin-bottom: 0.35rem; }
+.resource-card .btn { margin-top: 0.8rem; }
+@media (max-width: 900px) {
+  .tool-index-grid, .tool-detail-card, .tool-detail-card.reverse { grid-template-columns: 1fr; }
+  .tool-detail-card.reverse .tool-detail-logo { order: 0; }
+  .tool-detail-logo { min-height: 190px; }
+}
+@media (max-width: 620px) {
+  html { font-size: 13px; }
+  .resource-card { grid-template-columns: 1fr; text-align: left; }
+  .resource-card img { width: 96px; height: 96px; }
+  .tool-index-card img { height: 70px; }
+}

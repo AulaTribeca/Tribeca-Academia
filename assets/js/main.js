@@ -1,6 +1,6 @@
-/* Tribeca Academia v0.4 */
+/* Tribeca Academia v0.5 */
 const TRIBECA_CONFIG = {
-  email: "tribecaacademia@correo.com",
+  email: "tribecaacademia@gmail.com",
   whatsappNumber: "34XXXXXXXXX",
   whatsappText: "Ola, quero solicitar información sobre Tribeca Academia."
 };
