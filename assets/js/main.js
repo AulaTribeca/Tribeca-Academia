@@ -1,9 +1,8 @@
-
-/* Tribeca Academia v0.3 */
+/* Tribeca Academia v0.4 */
 const TRIBECA_CONFIG = {
   email: "tribecaacademia@correo.com",
   whatsappNumber: "34XXXXXXXXX",
-  whatsappText: "Hola, quiero solicitar información sobre Tribeca Academia."
+  whatsappText: "Ola, quero solicitar información sobre Tribeca Academia."
 };
 
 const body = document.body;
@@ -14,6 +13,7 @@ const backToTop = document.querySelector(".back-to-top");
 const contactForm = document.querySelector("#contact-form");
 const contactEmailLink = document.querySelector("#contact-email-link");
 const contactWhatsappLink = document.querySelector("#contact-whatsapp-link");
+const languageSelect = document.querySelector("#language-select");
 
 yearNodes.forEach((node) => { node.textContent = new Date().getFullYear(); });
 
@@ -30,15 +30,25 @@ if (contactWhatsappLink) {
     contactWhatsappLink.textContent = "☏ Escribir por WhatsApp";
   } else {
     contactWhatsappLink.href = "contacto.html";
-    contactWhatsappLink.textContent = "☏ WhatsApp pendiente de configurar";
+    contactWhatsappLink.textContent = "☏ WhatsApp pendente de configurar";
   }
+}
+
+if (languageSelect) {
+  languageSelect.addEventListener("change", () => {
+    const lang = languageSelect.value;
+    if (lang === "gl") return;
+    const currentUrl = window.location.href;
+    const translateUrl = `https://translate.google.com/translate?sl=gl&tl=${encodeURIComponent(lang)}&u=${encodeURIComponent(currentUrl)}`;
+    window.location.href = translateUrl;
+  });
 }
 
 if (navToggle && mainNav) {
   navToggle.addEventListener("click", () => {
     const isOpen = body.classList.toggle("nav-open");
     navToggle.setAttribute("aria-expanded", String(isOpen));
-    navToggle.setAttribute("aria-label", isOpen ? "Cerrar menú" : "Abrir menú");
+    navToggle.setAttribute("aria-label", isOpen ? "Pechar menú" : "Abrir menú");
   });
 
   mainNav.addEventListener("click", (event) => {
@@ -77,20 +87,20 @@ if (contactForm) {
     const servicio = String(formData.get("servicio") || "").trim();
     const mensaje = String(formData.get("mensaje") || "").trim();
 
-    const subject = encodeURIComponent(`Solicitud de información | ${nombre || "Tribeca Academia"}`);
+    const subject = encodeURIComponent(`Solicitude de información | ${nombre || "Tribeca Academia"}`);
     const bodyLines = [
-      "Hola, quiero solicitar información sobre Tribeca Academia.",
+      "Ola, quero solicitar información sobre Tribeca Academia.",
       "",
-      `Nombre: ${nombre}`,
+      `Nome: ${nombre}`,
       `Forma de contacto: ${contacto}`,
-      `Etapa, curso o contexto: ${etapa || "No indicado"}`,
-      `Modalidad preferida: ${modalidad || "No indicada"}`,
-      `Servicio de interés: ${servicio || "No indicado"}`,
+      `Etapa, curso ou contexto: ${etapa || "Non indicado"}`,
+      `Modalidade preferida: ${modalidad || "Non indicada"}`,
+      `Servizo de interese: ${servicio || "Non indicado"}`,
       "",
-      "Mensaje:",
+      "Mensaxe:",
       mensaje,
       "",
-      "He aceptado que la información se utilice únicamente para responder a esta solicitud."
+      "Aceptei que a información se utilice unicamente para responder a esta solicitude."
     ];
     window.location.href = `mailto:${TRIBECA_CONFIG.email}?subject=${subject}&body=${encodeURIComponent(bodyLines.join("\n"))}`;
   });
