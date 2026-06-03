@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" role="img" aria-labelledby="t d">
+<title id="t">Materiales de trabajo</title><desc id="d">Ilustración de materiales educativos, cuadernos y lápices.</desc>
+<rect width="900" height="620" fill="#f8f1e4"/><rect x="98" y="98" width="704" height="400" rx="38" fill="#fffaf1" stroke="#e6d6b8" stroke-width="3"/>
+<rect x="205" y="195" width="220" height="250" rx="18" fill="#0b2d19" transform="rotate(-4 315 320)"/><rect x="330" y="155" width="240" height="285" rx="18" fill="#efe0c7" transform="rotate(5 450 298)"/><rect x="520" y="220" width="140" height="210" rx="18" fill="#d8bd7b" transform="rotate(-7 590 325)"/>
+<path d="M245 250h120M245 295h140M245 340h95M380 220h130M390 270h120M550 285h70M552 330h56" stroke="#fffaf1" stroke-width="10" stroke-linecap="round" opacity="0.75"/>
+<path d="M615 165l80 210" stroke="#815f2d" stroke-width="18" stroke-linecap="round"/><path d="M610 152l24 28" stroke="#0b2d19" stroke-width="18" stroke-linecap="round"/>
+<text x="450" y="555" text-anchor="middle" font-family="Georgia, serif" font-size="34" fill="#0b2d19">Sustituir por foto real</text>
+</svg>

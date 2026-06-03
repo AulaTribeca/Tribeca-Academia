@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" role="img" aria-labelledby="t d">
+<title id="t">Aula principal</title><desc id="d">Ilustración de un aula tranquila con mesas de estudio.</desc>
+<rect width="900" height="620" fill="#f8f1e4"/><rect x="60" y="70" width="780" height="430" rx="34" fill="#fffaf1" stroke="#e6d6b8" stroke-width="3"/>
+<rect x="110" y="120" width="260" height="160" rx="22" fill="#0b2d19"/><path d="M140 154h190M140 190h120M140 226h155" stroke="#d8bd7b" stroke-width="10" stroke-linecap="round"/>
+<rect x="430" y="120" width="350" height="165" rx="24" fill="#efe0c7"/><circle cx="715" cy="165" r="36" fill="#d8bd7b"/><path d="M465 235h135M465 198h210" stroke="#9b7736" stroke-width="9" stroke-linecap="round"/>
+<path d="M145 390h240M515 390h240" stroke="#815f2d" stroke-width="28" stroke-linecap="round"/><path d="M185 390v95M345 390v95M555 390v95M715 390v95" stroke="#815f2d" stroke-width="14" stroke-linecap="round"/>
+<rect x="165" y="332" width="200" height="58" rx="18" fill="#fbf4e8" stroke="#d8bd7b" stroke-width="3"/><rect x="535" y="332" width="200" height="58" rx="18" fill="#fbf4e8" stroke="#d8bd7b" stroke-width="3"/>
+<text x="450" y="555" text-anchor="middle" font-family="Georgia, serif" font-size="34" fill="#0b2d19">Sustituir por foto real</text>
+</svg>

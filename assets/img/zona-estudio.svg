@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" role="img" aria-labelledby="t d">
+<title id="t">Zona de estudio</title><desc id="d">Ilustración de una mesa de trabajo con libros y luz cálida.</desc>
+<rect width="900" height="620" fill="#f8f1e4"/><circle cx="735" cy="128" r="55" fill="#d8bd7b" opacity="0.9"/><rect x="100" y="100" width="700" height="375" rx="34" fill="#fffaf1" stroke="#e6d6b8" stroke-width="3"/>
+<path d="M190 405h520" stroke="#815f2d" stroke-width="32" stroke-linecap="round"/><path d="M245 405v85M655 405v85" stroke="#815f2d" stroke-width="16" stroke-linecap="round"/>
+<rect x="225" y="295" width="190" height="70" rx="12" fill="#0b2d19"/><rect x="435" y="278" width="95" height="88" rx="10" fill="#d8bd7b"/><rect x="548" y="304" width="130" height="62" rx="10" fill="#efe0c7"/>
+<path d="M245 324h135M455 306h52M570 330h85" stroke="#fffaf1" stroke-width="8" stroke-linecap="round" opacity="0.8"/>
+<text x="450" y="555" text-anchor="middle" font-family="Georgia, serif" font-size="34" fill="#0b2d19">Sustituir por foto real</text>
+</svg>

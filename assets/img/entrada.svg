@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" role="img" aria-labelledby="t d">
+<title id="t">Entrada de la academia</title><desc id="d">Ilustración de una entrada elegante con rótulo de Tribeca Academia.</desc>
+<rect width="900" height="620" fill="#f8f1e4"/><rect x="120" y="75" width="660" height="420" rx="36" fill="#fffaf1" stroke="#e6d6b8" stroke-width="3"/>
+<rect x="200" y="125" width="500" height="86" rx="22" fill="#0b2d19"/><text x="450" y="180" text-anchor="middle" font-family="Georgia, serif" font-size="38" fill="#d8bd7b">TRIBECA ACADEMIA</text>
+<rect x="280" y="255" width="340" height="240" rx="20" fill="#0b2d19"/><rect x="310" y="285" width="280" height="180" rx="16" fill="#f8f1e4" opacity="0.88"/>
+<path d="M450 255v240" stroke="#d8bd7b" stroke-width="7"/><circle cx="430" cy="382" r="8" fill="#d8bd7b"/><circle cx="470" cy="382" r="8" fill="#d8bd7b"/>
+<text x="450" y="555" text-anchor="middle" font-family="Georgia, serif" font-size="34" fill="#0b2d19">Sustituir por foto real</text>
+</svg>
