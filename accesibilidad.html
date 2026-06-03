@@ -1,40 +1,78 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="es">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Accesibilidad | Tribeca Academia</title>
-  <meta name="description" content="Declaración de accesibilidad de Tribeca Academia.">
-  <meta name="theme-color" content="#061f11">
-  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/css/styles.css">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Accesibilidad | Tribeca Academia</title>
+<meta content="Declaración de accesibilidad de Tribeca Academia." name="description"/>
+<meta content="#061f11" name="theme-color"/>
+<meta content="Accesibilidad | Tribeca Academia" property="og:title"/>
+<meta content="Declaración de accesibilidad de Tribeca Academia." property="og:description"/>
+<meta content="website" property="og:type"/>
+<meta content="assets/img/logo-tribeca-academia.png" property="og:image"/>
+<link href="assets/img/favicon.png" rel="icon" type="image/png"/>
+<link as="style" href="assets/css/styles.css" rel="preload"/>
+<link href="assets/css/styles.css" rel="stylesheet"/>
 </head>
 <body>
-  <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
-  <header class="site-header" aria-label="Cabecera principal"><div class="container header-inner"><a class="brand" href="index.html" aria-label="Inicio de Tribeca Academia"><img src="assets/img/tribeca-academia-logo.svg" alt="Logotipo de Tribeca Academia" width="54" height="54"><span class="brand-text"><span class="brand-title">Tribeca Academia</span><span class="brand-subtitle">Refuerzo educativo</span></span></a><nav class="main-nav" id="main-nav" aria-label="Navegación principal"><a href="index.html#servicios">Servicios</a><a href="index.html#metodologia">Metodología</a><a href="index.html#tarifas">Tarifas</a><a href="index.html#instalaciones">Instalaciones</a><a href="index.html#herramientas">Herramientas</a><a href="index.html#contacto">Contacto</a></nav><div class="header-actions"><a class="btn btn-primary" href="index.html#contacto">Solicitar información</a><button class="nav-toggle" type="button" aria-controls="main-nav" aria-expanded="false" aria-label="Abrir menú"><span></span><span></span><span></span></button></div></div></header>
-
-  <main id="contenido">
-    <section class="page-hero"><div class="container"><p class="eyebrow">Accesibilidad</p><h1>Declaración de accesibilidad</h1><p class="lead">La web se ha preparado con estructura semántica, navegación por teclado, contraste cuidado y adaptación a distintos tamaños de pantalla.</p></div></section>
-    <section class="legal-content container"><article>
-      <h2>1. Compromiso</h2>
-      <p>Tribeca Academia aspira a que su web sea clara, navegable y comprensible para el mayor número posible de personas, incluyendo personas que utilizan lectores de pantalla, navegación por teclado o dispositivos móviles.</p>
-      <h2>2. Medidas incorporadas</h2>
-      <ul>
-        <li>Estructura con encabezados jerárquicos y regiones semánticas.</li>
-        <li>Enlace para saltar al contenido principal.</li>
-        <li>Textos alternativos en imágenes informativas.</li>
-        <li>Menú adaptable a móviles con atributos ARIA.</li>
-        <li>Respeto de la preferencia de reducción de movimiento del sistema.</li>
-        <li>Contrastes cromáticos revisados en la interfaz principal.</li>
-      </ul>
-      <h2>3. Contenido pendiente</h2>
-      <p>Cuando se sustituyan los marcadores por fotografías reales de las instalaciones, deberán añadirse textos alternativos descriptivos y fieles al contenido de cada imagen.</p>
-      <h2>4. Comunicación de incidencias</h2>
-      <p>Si una persona detecta una barrera de accesibilidad, puede comunicarlo mediante el correo de contacto de la academia para su revisión.</p>
-    </article></section>
-  </main>
-
-  <footer class="site-footer" aria-label="Pie de página"><div class="container"><div class="footer-grid"><div class="footer-brand"><img src="assets/img/tribeca-academia-logo.svg" alt="Logotipo de Tribeca Academia"><p>Tribeca Academia, refuerzo educativo, metodología de estudio y orientación académica dentro del ecosistema Tribeca.</p></div><div class="footer-col"><h2>Academia</h2><ul class="footer-links"><li><a href="index.html#servicios">Servicios</a></li><li><a href="index.html#metodologia">Metodología</a></li><li><a href="index.html#tarifas">Tarifas</a></li><li><a href="index.html#instalaciones">Instalaciones</a></li></ul></div><div class="footer-col"><h2>Herramientas</h2><ul class="footer-links"><li><a href="https://tribeca-aula.github.io" target="_blank" rel="noopener">Tribeca Aula</a></li><li><a href="https://itinera.github.io" target="_blank" rel="noopener">ITINERA</a></li><li><a href="https://lumen-v.github.io" target="_blank" rel="noopener">LUMEN-V</a></li></ul></div><div class="footer-col"><h2>Información legal</h2><ul class="footer-links"><li><a href="aviso-legal.html">Aviso legal</a></li><li><a href="privacidad.html">Privacidad</a></li><li><a href="cookies.html">Cookies</a></li><li><a href="accesibilidad.html">Accesibilidad</a></li><li><a href="index.html#contacto">Contacto</a></li></ul></div></div><div class="footer-bottom"><span>© <span id="year"></span> Tribeca Academia. Todos los derechos reservados.</span><span>Web informativa de refuerzo educativo.</span></div></div></footer>
-  <button class="back-to-top" type="button" aria-label="Volver arriba">↑</button><script src="assets/js/main.js"></script>
+<a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+<header aria-label="Cabecera principal" class="site-header">
+<div class="container header-inner">
+<a aria-label="Inicio de Tribeca Academia" class="brand" href="index.html">
+<img alt="Logotipo de Tribeca Academia" height="48" src="assets/img/logo-tribeca-academia.png" width="48"/>
+<span class="brand-text">
+<span class="brand-title">Tribeca Academia</span>
+<span class="brand-subtitle">Pedagogía y refuerzo</span>
+</span>
+</a>
+<nav aria-label="Navegación principal" class="main-nav" id="main-nav">
+        <a href="index.html">Inicio</a>
+        <a href="servicios.html">Servicios</a>
+        <a href="metodologia.html">Método</a>
+        <a href="atencion-diversidad.html">Diversidad</a>
+        <a href="orientacion-academica.html">Orientación</a>
+        <a href="aula-virtual.html">Aula virtual</a>
+        <a href="instalaciones.html">Instalaciones</a>
+        <a href="contacto.html">Contacto</a>
+      </nav>
+<div class="header-actions">
+<a class="btn btn-primary" href="contacto.html#formulario">Solicitar información</a>
+<button aria-controls="main-nav" aria-expanded="false" aria-label="Abrir menú" class="nav-toggle" type="button"><span></span><span></span><span></span></button>
+</div>
+</div>
+</header>
+<main id="contenido">
+<section aria-labelledby="page-title" class="page-hero">
+<div class="container page-hero-card">
+<p class="breadcrumb"><a href="index.html">Inicio</a> · Accesibilidad</p>
+<p class="eyebrow">Accesibilidad</p>
+<h1 id="page-title">Compromiso de accesibilidad</h1>
+<p class="lead">Declaración de accesibilidad de Tribeca Academia.</p>
+</div>
+</section>
+<section class="section"><div class="container text-card"><p>La web se ha estructurado con navegación clara, contraste cuidado, textos alternativos en imágenes principales, enlaces descriptivos y diseño adaptable a distintos tamaños de pantalla.</p><p>Si se detecta cualquier barrera de acceso, puede comunicarse mediante la página de contacto.</p></div></section>
+</main>
+<footer aria-label="Pie de página" class="site-footer">
+<div class="container footer-inner">
+<div class="footer-identity">
+<img alt="Logotipo de Tribeca Academia" src="assets/img/logo-tribeca-academia.png"/>
+<div>
+<strong>Tribeca Academia</strong>
+<span>Unha marca de Tribeca Academia</span>
+<small>Calle Rafael Juan, 33, 15130, Corcubión, A Coruña</small>
+</div>
+</div>
+<p class="footer-description">Tribeca Academia é un centro de pedagoxía e reforzo educativo que adapta o ensino a cada persoa, aproveita as súas oportunidades de mellora. Os servizos de Tribeca Academia son para persoas de tódalas idades e contextos, tanto para as persoas que están cursando estudos regrados como para as persoas que queren aprender un idioma novo ou mellorar unha habilidade.</p>
+<nav aria-label="Navegación secundaria" class="footer-nav">
+<a href="detras-de-tribeca.html">Detrás de Tribeca</a>
+<a href="aviso-legal.html">Aviso legal</a>
+<a href="soporte.html">Soporte</a>
+<a href="contacto.html">Contacto</a>
+</nav>
+</div>
+</footer>
+<button aria-label="Volver arriba" class="back-to-top" type="button">↑</button>
+<script src="assets/js/main.js"></script>
 </body>
 </html>

@@ -1,54 +1,23 @@
-# Tribeca Academia v0.1
+# Tribeca Academia v0.3
 
-Web informativa estática para Tribeca Academia, preparada para publicar en GitHub Pages o cualquier alojamiento estático.
+Web estática informativa para Tribeca Academia.
 
-## Qué incluye
+## Cambios principales de esta versión
 
-- Página principal `index.html`.
-- Secciones de servicios, metodología, tarifas sin precios visibles, instalaciones, herramientas de marca y contacto.
-- Páginas legales base: aviso legal, privacidad, cookies y accesibilidad.
-- Logotipo SVG propio de Tribeca Academia.
-- Marcadores visuales para fotografías de instalaciones.
-- Formulario de contacto sin base de datos, preparado mediante `mailto:`.
-- Diseño responsive y navegación móvil.
-- Sin Supabase, sin SQL y sin backend.
+- Portada rediseñada con aspecto más profesional, académico y dinámico.
+- Navegación por páginas independientes: servicios, diversidad, orientación, aula virtual, instalaciones, herramientas, información y contacto.
+- Inclusión de atención a la diversidad, orientación académica, planes individualizados y aula virtual incluida.
+- Eliminación de la galería de fotos de instalaciones.
+- Nuevo apartado de instalaciones sin imágenes, centrado en recursos y espacios.
+- Herramientas propias visibles en portada: Tribeca Aula, ITINERA y LUMEN-V.
+- Logotipos incorporados como imágenes PNG con fondo transparente y sin las letras inferiores.
+- Fotografía profesional añadida en “Detrás de Tribeca”.
+- Enfoque de tarifas suavizado: se remite a solicitud de información, sin mención agresiva a precios.
 
-## Cambios imprescindibles antes de publicar
+## Pendiente antes de publicar
 
-1. Sustituir el correo de ejemplo en `assets/js/main.js`:
-
-```js
-email: "tribecaacademia@correo.com"
-```
-
-2. Sustituir el número de WhatsApp si se quiere activar el enlace:
-
-```js
-whatsappNumber: "34XXXXXXXXX"
-```
-
-Debe escribirse con prefijo de país, sin espacios, por ejemplo `34600111222`.
-
-3. Completar en la web:
-
-- Dirección de la academia.
-- Horario.
-- Datos reales del titular en aviso legal y privacidad.
-- Enlaces reales de Tribeca Aula, ITINERA y LUMEN-V.
-
-4. Reemplazar las imágenes de `assets/img`:
-
-- `aula-principal.svg`
-- `zona-estudio.svg`
-- `entrada.svg`
-- `materiales.svg`
-
-Puedes sustituirlas por `.jpg`, `.png` o `.webp`, pero entonces debes cambiar las rutas en `index.html`.
-
-## Publicación en GitHub Pages
-
-Sube todos los archivos al repositorio y activa GitHub Pages desde la rama principal. No requiere instalación ni compilación.
-
-## Nota legal
-
-Los textos legales son una base informativa. Conviene revisarlos con los datos reales y con el funcionamiento definitivo de la web antes de publicarla.
+- Sustituir el correo de ejemplo en `assets/js/main.js`.
+- Configurar WhatsApp real si se desea.
+- Completar horario.
+- Completar datos legales definitivos en aviso legal, privacidad y cookies.
+- Sustituir enlaces provisionales de herramientas si ya existen URL públicas definitivas.
